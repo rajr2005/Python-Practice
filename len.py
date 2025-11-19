@@ -1,0 +1,6 @@
+S=input("Enter a word:")
+print("Length of word is",len(S))
+print("Upper case:",S.upper())
+print("Lower case:",S.lower())
+print("the Count of 'a' is:",S.count("a"))
+print(S.find("hi"))

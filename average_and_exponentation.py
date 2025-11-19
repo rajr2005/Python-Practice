@@ -1,0 +1,6 @@
+c=int(input("Enter first number:"))
+b=int(input("Enter second number:"))
+a=int(input("Enter third number:"))
+print("Cube of first number is:",c**3)
+print("Square of seconf number is:",b**2)
+print("Average of three numbers is:",(a+b+c)/3)

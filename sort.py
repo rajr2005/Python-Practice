@@ -1,0 +1,5 @@
+t=(5,6,2,4,8,3,1,7)
+print(t)
+l=list(t)
+l.sort()
+print(tuple(l))
